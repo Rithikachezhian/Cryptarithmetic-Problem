@@ -1,76 +1,86 @@
-ExpNo 8 : Solve Cryptarithmetic Problem,a CSP(Constraint Satisfaction Problem) using Python
-Name: RITHIKA N
-Register Number: 212223230172
-Aim:
-To solve Cryptarithmetic Problem,a CSP(Constraint Satisfaction Problem) using Python
-
-Procedure:
+<h1>ExpNo 8 : Solve Cryptarithmetic Problem,a CSP(Constraint Satisfaction Problem) using Python</h1> 
+<h3>Name: RITHIKA N </h3>
+<h3>Register Number:   212223230172 </h3>
+<H3>Aim:</H3>
+<p>
+    To solve Cryptarithmetic Problem,a CSP(Constraint Satisfaction Problem) using Python
+</p>
+<h3>Procedure:</h3>
 Input and Output
-Input: This algorithm will take three words.
-B A S E
-B A L L
-----------
-G A M E S
-Output: It will show which letter holds which number from 0 – 9. For this case it is like this.
+<br>Input:
+This algorithm will take three words.
+<br> B A S E<br>
+    B A L L<br>
+           ----------<br>
+           G A M E S<br>
 
-          B A S E                         2 4 6 1
-          B A L L                         2 4 5 5
-         ---------                       ---------
-        G A M E S                       0 4 9 1 6
-Algorithm For this problem, we will define a node, which contains a letter and its corresponding values.
+Output:
+It will show which letter holds which number from 0 – 9.
+For this case it is like this.
 
-isValid(nodeList, count, word1, word2, word3)
+              B A S E                         2 4 6 1
+              B A L L                         2 4 5 5
+             ---------                       ---------
+            G A M E S                       0 4 9 1 6
+Algorithm
+For this problem, we will define a node, which contains a letter and its corresponding values.<br>
 
-Input − A list of nodes, the number of elements in the node list and three words.
+isValid(nodeList, count, word1, word2, word3)<br>
 
-Output − True if the sum of the value for word1 and word2 is same as word3 value.
+Input − A list of nodes, the number of elements in the node list and three words.<br>
 
-Begin
-m := 1
-for each letter i from right to left of word1, do
-ch := word1[i]
-for all elements j in the nodeList, do
-if nodeList[j].letter = ch, then
-break
-done
-val1 := val1 + (m * nodeList[j].value)
-m := m * 10
-done
+Output − True if the sum of the value for word1 and word2 is same as word3 value.<br>
 
-m := 1
-for each letter i from right to left of word2, do
-ch := word2[i]
-for all elements j in the nodeList, do
-if nodeList[j].letter = ch, then
-break
-done
+Begin<br>
+   m := 1<br>
+   for each letter i from right to left of word1, do<br>
+      ch := word1[i]<br>
+      for all elements j in the nodeList, do<br>
+         if nodeList[j].letter = ch, then<br>
+            break<br>
+      done<br>
+      val1 := val1 + (m * nodeList[j].value)<br>
+      m := m * 10<br>
+   done<br>
 
-  val2 := val2 + (m * nodeList[j].value)
-  m := m * 10
-done
+   m := 1<br>
+   for each letter i from right to left of word2, do<br>
+      ch := word2[i]<br>
+      for all elements j in the nodeList, do<br>
+         if nodeList[j].letter = ch, then<br>
+            break<br>
+      done<br>
 
-m := 1
-for each letter i from right to left of word3, do
-ch := word3[i]
-for all elements j in the nodeList, do
-if nodeList[j].letter = ch, then
-break
-done
+      val2 := val2 + (m * nodeList[j].value)
+      m := m * 10
+   done<br>
 
-  val3 := val3 + (m * nodeList[j].value)
-  m := m * 10
-done
+   m := 1<br>
+   for each letter i from right to left of word3, do<br>
+      ch := word3[i]<br>
+      for all elements j in the nodeList, do<br>
+         if nodeList[j].letter = ch, then<br>
+            break<br>
+      done<br>
 
-if val3 = (val1 + val2), then
-return true
-return false
-End
+      val3 := val3 + (m * nodeList[j].value)
+      m := m * 10
+   done<br>
 
-Sample Input and Output:
-SEND = 9567
-MORE = 1085
-MONEY = 10652
-Program :
+   if val3 = (val1 + val2), then<br>
+      return true<br>
+   return false<br>
+End<br>
+<hr>
+<h2>Sample Input and Output:</h2>
+SEND = 9567<br>
+MORE = 1085<br>
+<hr>
+MONEY = 10652<br>
+<hr>
+
+## Program :
+````
 
 from itertools import permutations
 
@@ -103,7 +113,12 @@ if solution:
 else:
     print("No solution found.")
 
-Output :
-Screenshot 2026-09-05 132713
-Result:
-Thus a Cryptarithmetic Problem was solved using Python successfully
+````
+
+## Output :
+
+<img width="198" height="100" alt="Screenshot 2026-09-05 132713" src="https://github.com/user-attachments/assets/d475a357-63f3-494e-8b7f-b3d411587b23" />
+
+
+<h2>Result:</h2>
+<p> Thus a Cryptarithmetic Problem was solved using Python successfully</p>
